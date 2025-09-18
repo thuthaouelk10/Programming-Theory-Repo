@@ -16,22 +16,26 @@ public class MenuUIHandler : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        if (lastScoreText == null) return;
         // Show last score from previous session if any
-        if (DataManager.Instance != null)
+        var dm = DataManager.Instance;
+        if (dm != null && (dm.LastScore > 0 || !string.IsNullOrEmpty(dm.LastPlayer)))
         {
-            var dm = DataManager.Instance;
-            if (!string.IsNullOrEmpty(dm.LastPlayer) || dm.LastScore > 0)
-                lastScoreText.text = "{dm.LastScore} by {dm.LastPlayer}";
-            else
-                lastScoreText.text = "0";
-        } 
+            string who = string.IsNullOrEmpty(dm.LastPlayer) ? "Unknown" : dm.LastPlayer;
+            lastScoreText.text = $"{dm.LastScore} by {who}";
+        }
+        else lastScoreText.text = "0"; 
     }
 
     public void StartGame()
     {
         var dm = DataManager.Instance;
-        if (dm != null) dm.PlayerName = nameInput.text.Trim();
-            SceneManager.LoadScene(1);
+        if (dm != null)
+        {
+            var trimmed = (nameInput != null ? nameInput.text : "").Trim();
+            dm.PlayerName = string.IsNullOrEmpty(trimmed) ? "Player" : trimmed;
+        }
+        SceneManager.LoadScene(1);
     }
 
     public void Acknowledgments()

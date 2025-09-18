@@ -51,7 +51,7 @@ public class DataManager : MonoBehaviour
     public void SetNewLastScore(int score)
     {
         LastScore = score;
-        LastPlayer = PlayerName;
+        LastPlayer = string.IsNullOrEmpty(PlayerName) ? "Player" : PlayerName;
         SaveNameandScore();
     }
 }

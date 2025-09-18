@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 6920918}
   - component: {fileID: 6920917}
   - component: {fileID: 6920916}
+  - component: {fileID: 6920919}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -153,9 +154,9 @@ RectTransform:
   - {fileID: 1961563117}
   - {fileID: 429845547}
   - {fileID: 1005596358}
+  - {fileID: 1017398954}
   - {fileID: 756800548}
   - {fileID: 2143683257}
-  - {fileID: 1017398954}
   - {fileID: 291616909}
   - {fileID: 568735119}
   - {fileID: 395938154}
@@ -229,6 +230,20 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!114 &6920919
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6920914}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7138c23682507440ac6dbba061a0f45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuUIHandler
+  nameInput: {fileID: 1017398955}
+  lastScoreText: {fileID: 2143683258}
 --- !u!1 &263261268
 GameObject:
   m_ObjectHideFlags: 0
@@ -447,7 +462,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 291616911}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 6920919}
+        m_TargetAssemblyTypeName: MenuUIHandler, Assembly-CSharp
+        m_MethodName: StartGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &291616911
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -705,7 +732,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 395938156}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 6920919}
+        m_TargetAssemblyTypeName: MenuUIHandler, Assembly-CSharp
+        m_MethodName: Acknowledgments
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &395938156
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1361,7 +1400,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 568735121}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 6920919}
+        m_TargetAssemblyTypeName: MenuUIHandler, Assembly-CSharp
+        m_MethodName: Exit
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &568735121
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2221,6 +2272,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb592985246025b449a60468ecb5a4e0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DataManager
+  PlayerName: 
+  LastScore: 0
+  LastPlayer: 
 --- !u!4 &1261001937
 Transform:
   m_ObjectHideFlags: 0
