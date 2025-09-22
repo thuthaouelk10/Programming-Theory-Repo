@@ -3,19 +3,19 @@ using UnityEngine;
 //Inheritance
 public class Sheep : Target
 {
-    public ParticleSystem explosionParticle;
+    public ParticleSystem explosionParticleOne;
+    public ParticleSystem explosionParticleCombo;
     public override void OnHit()
     {
-        MainManager.Instance.AddScore(scoreValue);
-        MainManager.Instance.AddSheep();
+        MainManager.Instance.AddSheep(scoreValue);
         //TODO: Play VFX/SFX
         Destroy(gameObject);
-        Instantiate(explosionParticle, transform.position, explosionParticle.transform.rotation);
+        Instantiate(explosionParticleOne, transform.position, explosionParticleOne.transform.rotation);
     }
     public override void OnHit(int comboMultiplier)
     {
-        MainManager.Instance.AddScore(scoreValue * comboMultiplier);
-        MainManager.Instance.AddSheep();
+        MainManager.Instance.AddSheep(scoreValue * comboMultiplier);
+        Instantiate(explosionParticleCombo, transform.position, explosionParticleCombo.transform.rotation);
         Destroy(gameObject);
     }
 }

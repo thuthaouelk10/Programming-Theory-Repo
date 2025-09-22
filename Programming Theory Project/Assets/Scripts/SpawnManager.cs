@@ -4,11 +4,11 @@ using System.Collections;
 public class SpawnManager : MonoBehaviour
 {
     [SerializeField] Target[] prefabs; //assign Sheep and Wolf prefabs in inspector
-    [SerializeField] float spawnInterval = 1.0f;
+    [SerializeField] float spawnInterval = 1.5f;
     [SerializeField] private bool isSpawning;
-    public float xRange = 3f;
-    public float ySpawnPos = -4f;
-    public float zSpawnPos = -0.9f;
+    public float xRange = 7f;
+    public float ySpawnPos = -2f;
+    public float zSpawnPos = -3f;
 
     void OnEnable()
     {
@@ -33,9 +33,8 @@ public class SpawnManager : MonoBehaviour
     void SpawnRandomTarget()
     {
         var prefab = prefabs[Random.Range(0, prefabs.Length)];
-        Target t = Instantiate(prefab, RandomSpawnPos(), Quaternion.identity);
-        t.Launch(Vector3.up);
-
+        Target t = Instantiate(prefab, RandomSpawnPos(), prefab.transform.rotation);
+        t.Launch(Vector3.up);  // keep this
     }
     Vector3 RandomSpawnPos()
     {

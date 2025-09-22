@@ -3,9 +3,8 @@ using UnityEngine;
 public class Target : MonoBehaviour
 {
     // Encapsulated fields with protected access for inheritance
-    [SerializeField] protected float launchForceMin = 6f;
+    [SerializeField] protected float launchForceMin = 7f;
     [SerializeField] protected float launchForceMax = 10f;
-    [SerializeField] protected float torque = 0.5f;
     [SerializeField] protected int scoreValue = 1;
     [SerializeField] protected float lifetime = 6f;
     [SerializeField] private float yBoundary = -7f;
@@ -44,11 +43,7 @@ public class Target : MonoBehaviour
     {
         float launchForce = Random.Range(launchForceMin, launchForceMax);
         rb.AddForce(directionUp * launchForce, ForceMode.Impulse);
-        if (torque > 0f)
-            rb.AddTorque(Random.insideUnitSphere * torque, ForceMode.Impulse);
     }
-
-
 
     void DestroySelf()
     {

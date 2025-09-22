@@ -431,6 +431,9 @@ GameObject:
   m_Component:
   - component: {fileID: 8417408323095427051}
   - component: {fileID: 5678330512837151355}
+  - component: {fileID: 2856319330048726229}
+  - component: {fileID: 5152879737472081614}
+  - component: {fileID: 489141168531061669}
   m_Layer: 0
   m_Name: Brown Wolf animated
   m_TagString: Untagged
@@ -446,14 +449,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1730130815279853064}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0.9973272, z: -0, w: 0.073065}
-  m_LocalPosition: {x: 0.03, y: -0.49, z: -1.02}
+  m_LocalRotation: {x: 0, y: -0.9961947, z: 0, w: 0.08715588}
+  m_LocalPosition: {x: 0.03, y: -0.49, z: -3}
   m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2198657598885579414}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: -891.62, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -170, z: 0}
 --- !u!111 &5678330512837151355
 Animation:
   m_ObjectHideFlags: 0
@@ -471,6 +474,73 @@ Animation:
   m_AnimatePhysics: 0
   m_UpdateMode: 0
   m_CullingType: 0
+--- !u!65 &2856319330048726229
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730130815279853064}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.027468411, y: 0.037175268, z: 0.040582396}
+  m_Center: {x: 0.00088703167, y: 0.017772242, z: 0.00059318665}
+--- !u!54 &5152879737472081614
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730130815279853064}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 80
+  m_CollisionDetection: 0
+--- !u!114 &489141168531061669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730130815279853064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21e0b8f0642487c41afab872e00489b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Wolf
+  launchForceMin: 7
+  launchForceMax: 10
+  scoreValue: 1
+  lifetime: 6
+  yBoundary: -7
+  lifePenalty: 1
+  explosionParticle: {fileID: 6601538019107920666, guid: 70a1428e5f80a4866a779ef1ab9fe521, type: 3}
 --- !u!1 &2037713964388320453
 GameObject:
   m_ObjectHideFlags: 0
