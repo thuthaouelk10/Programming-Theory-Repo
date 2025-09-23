@@ -34,15 +34,15 @@ Duplicating logic (like saving data in multiple places) can cause persistent bug
 
 🙏 Acknowledgments
 This game includes free 3D assets, generously provided by the following creators:
-1. “Sleepy Sheepy” by Tomato Owl
-Available at: Sketchfab
-Licensed under: Creative Commons Attribution (CC BY 4.0)
-2. “Brown wolf ears” by Reh
-Available at: Sketchfab
-Licensed under: Creative Commons Attribution (CC BY 4.0)
-3. "aphmau_wolf_ears_and_tail tgetgheh" by GochaZaba11
-Available at: Sketchfab
-Licensed under: Creative Commons Attribution (CC BY 4.0)
+1. “Sleepy Sheepy” by Tomato Owl;
+Available at: Sketchfab;
+Licensed under: Creative Commons Attribution (CC BY 4.0).
+2. “Brown wolf ears” by Reh;
+Available at: Sketchfab;
+Licensed under: Creative Commons Attribution (CC BY 4.0).
+3. "aphmau_wolf_ears_and_tail tgetgheh" by GochaZaba11;
+Available at: Sketchfab;
+Licensed under: Creative Commons Attribution (CC BY 4.0).
 A big thank-you to these creators for sharing their amazing work!
 
 📷 Screenshots / Demo Video
