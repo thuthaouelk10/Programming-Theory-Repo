@@ -40,6 +40,9 @@ Licensed under: Creative Commons Attribution (CC BY 4.0)
 2. “Brown wolf ears” by Reh
 Available at: Sketchfab
 Licensed under: Creative Commons Attribution (CC BY 4.0)
+3. "aphmau_wolf_ears_and_tail tgetgheh" by GochaZaba11
+Available at: Sketchfab
+Licensed under: Creative Commons Attribution (CC BY 4.0)
 A big thank-you to these creators for sharing their amazing work!
 
 📷 Screenshots / Demo Video
